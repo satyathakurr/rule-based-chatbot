@@ -1,0 +1,8 @@
+[2026-05-09 14:53:37]
+User: hi
+Bot: Hi there!
+
+[2026-05-09 14:53:40]
+User: hello
+Bot: Hi there!
+
